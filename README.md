@@ -1,10 +1,27 @@
-## Hi there 👋
+# Hi, I am Song Le! 
 
-My name is Song Le. I am attending the University of Illinois Chicago (UIC) to earn my computer science degree while working at Amazon. Attending UIC helps me develop my programming skills in Python, C++, and C. 
+## About Me
 
-Working at Amazon Robotics, I enjoy working with automation and seeing how different robotics technologies can streamline repetitive tasks.
+My name is Song Le, and I am currently pursuing a Computer Science degree at the University of Illinois Chicago (UIC) while working at Amazon. Throughout my education at UIC, I have been developing my programming skills in Python, C++, and C while expanding my knowledge of data structures, algorithms, and software development. Next semester, I will be taking 300-level computer science courses and one 400-level course at UIC.
 
-Resume Link
+Working at Amazon Robotics, I enjoy learning about automation and seeing how different robotic technologies can streamline repetitive tasks and improve operational efficiency. I am interested in applying my programming knowledge to solve real-world problems and continuing to develop my technical skills.
+
+I am a CodePath alum who took a Technical Interview Prep course, where I learned about data structures using Python. I also took a Web Development course, where I created a website using HTML, JavaScript, and CSS. Additionally, I took a Cybersecurity course, where I learned about brute-force attacks, malware payloads, and security vulnerabilities in a controlled learning environment.
+
+## Technical Skills
+
+- Programming Languages: Python, C++, C
+- Developer Tools: Git, GitHub, Visual Studio Code, Valgrind
+- Libraries: Pandas, Matplotlib, Seaborn, SciKit-Learn
+- Interests: Robotics, Automation, Cybersecurity, Data Science, Software Development
+
+
+## Connect With Me
+- https://www.linkedin.com/in/songtoan-le/
+
+### Blackjack Counter - Python
+
+### Basic Calculator - C++
 
 <!--
 **Songtoan-Le/Songtoan-Le** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
