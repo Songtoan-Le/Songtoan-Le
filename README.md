@@ -17,7 +17,7 @@ I am a CodePath alum who took a Technical Interview Prep course, where I learned
 
 
 ## Connect With Me
-- LinkedIn](https://www.linkedin.com/in/songtoan-le/)
+- [LinkedIn](https://www.linkedin.com/in/songtoan-le/)
 
 ## My Projects
 
