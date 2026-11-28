@@ -17,11 +17,17 @@ I am a CodePath alum who took a Technical Interview Prep course, where I learned
 
 
 ## Connect With Me
-- https://www.linkedin.com/in/songtoan-le/
+- LinkedIn](https://www.linkedin.com/in/songtoan-le/)
 
-### Blackjack Counter - Python
+## My Projects
 
-### Basic Calculator - C++
+### [Blackjack Counter - Python](https://github.com/Songtoan-Le/BlackJack-Counter)
+
+A Python program that simulates Blackjack card draws and tracks the running count using the Hi-Lo card counting system.
+
+### [Basic Calculator - C++](https://github.com/Songtoan-Le/Basic-Calculator)
+
+A basic calculator program developed using C++. Features addition, subtraction, multiplication, division, and quadratic equations.
 
 <!--
 **Songtoan-Le/Songtoan-Le** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
