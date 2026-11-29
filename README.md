@@ -1,5 +1,7 @@
 # Hi, I am Song Le! 
 
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Computer+Science+Student+%40+UIC;Amazon+Robotics;CodePath+Alum;Python+%7C+C+%7C+C%2B%2B;Robotics+%26+Automation+Enthusiast)
+
 ## About Me
 
 My name is Song Le, and I am currently pursuing a Computer Science degree at the University of Illinois Chicago (UIC) while working at Amazon. Throughout my education at UIC, I have been developing my programming skills in Python, C++, and C while expanding my knowledge of data structures, algorithms, and software development. Next semester, I will be taking 300-level computer science courses and one 400-level course at UIC.
