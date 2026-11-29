@@ -1,6 +1,12 @@
 # Hi, I am Song Le! 
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=650&lines=Computer+Science+Student+%40+UIC;Amazon+Robotics;CodePath+Alum;Python+%7C+C+%7C+C%2B%2B;Robotics+%26+Automation+Enthusiast)
+<div align="center">
+
+<h1>Hi, I'm Song Le! 👋</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1500&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=🎓+Computer+Science+Student+%40+UIC;🤖+Amazon+Robotics;🚀+CodePath+Alum;💻+Python+%26+C%2B%2B;⚙️+Robotics+%26+Automation+Enthusiast" alt="Animated Headline" />
+
+</div>
 
 ## About Me
 
