@@ -1,10 +1,10 @@
-# Hi, I am Song Le! 
+# Hello, I am Song Le! 
 
-<div align="center">
+<h1 align="center">Hi, I'm Song Le! 👋</h1>
 
-<h1>Hi, I'm Song Le! 👋</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1500&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=🎓+Computer+Science+Student+%40+UIC;🤖+Amazon+Robotics;🚀+CodePath+Alum;💻+Python+%26+C%2B%2B;⚙️+Robotics+%26+Automation+Enthusiast" alt="Animated Headline" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=650&height=60&lines=%F0%9F%8E%93+Computer+Science+Student+%40+UIC;%F0%9F%A4%96+Amazon+Robotics;%F0%9F%9A%80+CodePath+Alum;%F0%9F%92%BB+Python+%26+C%2B%2B" alt="Typing SVG" />
+</p>
 
 </div>
 
