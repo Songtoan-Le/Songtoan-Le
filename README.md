@@ -2,7 +2,9 @@
 # Hello, I am Song Le! 
 -->
 
-<h1 align="center">Hi, I'm Song Le! 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Song%20Le&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=650&height=60&lines=%F0%9F%8E%93+Computer+Science+Student+%40+UIC;%F0%9F%A4%96+Amazon+Robotics;%F0%9F%9A%80+CodePath+Alum;%F0%9F%92%BB+Python+%26+C%2B%2B;%E2%9A%99%EF%B8%8F+Robotics+%26+Automation+Enthusiast" alt="Typing SVG" />
